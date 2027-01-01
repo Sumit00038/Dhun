@@ -20,10 +20,10 @@
     "express-rate-limit": "^7.4.1",
     "helmet": "^8.0.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.8.0",
+    "mongoose": "^9.14.2",
     "morgan": "^1.10.0",
-    "zod": "^3.23.8",
-    "multer": "^2.0.2"
+    "multer": "^2.0.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "nodemon": "^3.1.7"
