@@ -1,0 +1,10 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dhun Android app – React Native + Expo (Phase 9)",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo \"Mobile app will be scaffolded in Phase 9 with Expo\""
+  }
+}

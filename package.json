@@ -1,0 +1,25 @@
+{
+  "name": "dhun",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dhun \u2014 Lightweight music streaming platform",
+  "workspaces": [
+    "apps/*",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:web\"",
+    "build:web": "npm run build --workspace=apps/web",
+    "start:backend": "npm run start --workspace=backend",
+    "lint": "echo \"Linting not configured yet\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

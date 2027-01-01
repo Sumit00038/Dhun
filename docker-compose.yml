@@ -1,0 +1,18 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: dhun-mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_DATABASE: dhun
+    ports:
+      - "27017:27017"
+    volumes:
+      - dhun_mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  dhun_mongodb_data:
